@@ -47,3 +47,14 @@ flutter run
 Follow the Requirements for Submission in the activity file: the
 discussion answer in README.md, screenshots before and after the
 enhancement, and the link to your GitHub project repository.
+
+
+## Discussion
+
+The sample output says that I should keep my Lab1A post, with 8 more post to reach 10. It didn’t imply if I should make it only me and my classmate’s post so I added other people with random names and posts. Next is the first enhancement, I already added 10 posts. I used ListView.builder to display each post. So now, I need to do the 20 notifications. I used a list of Maps containing name, post, description for each notification. I used ListView.separated to display 20 notifications.
+
+For the 2nd enhancement I update the Appbar title so the title changes whenever the user is viewing Home, notifications or profile. 3rd enhancement says that I should add a profile tab to the bottom navigation bar. I added it to the BottomNavigationBarItem and labelled it Profile. 4th enhancement It says that I can rename my application from facebook to Corner. 5th enhancement I changed my color palette to a brown or mocha theme. I updated the constants.dart.
+
+One of the challenges I encountered was displaying 20 notifications using Column. The content exceeds the available screen space and causes an overflow. I addressed this by replacing the Column with ListView.separated, which allows the notifications to scroll and automatically displays dividers between them.
+
+I learned how to manage multiple posts and notifications efficiently using lists and how to customize an application through navigation, app naming, and changing color themes.

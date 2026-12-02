@@ -1,7 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import '../constants.dart';
 import 'newsfeed_screen.dart';
+import 'notification_screen.dart';
 
 // The main screen: a "facebook" app bar and a bottom navigation bar
 // (Home, Notifications). Tapping Home shows the newsfeed.
@@ -16,9 +16,10 @@ class HomeScreen extends StatefulWidget {
 class _HomeScreenState extends State<HomeScreen> {
   int _selectedIndex = 0;
 
-  static const List<Widget> _pages = <Widget>[
-    NewsFeedScreen(),
-    Center(child: Text('Notifications')),
+  final List<Widget> _pages = <Widget>[
+    const NewsFeedScreen(),
+    const NotificationScreen(),
+    const Center(child: Text('My Profile')),
   ];
 
   void _onItemTapped(int index) {
@@ -31,10 +32,10 @@ class _HomeScreenState extends State<HomeScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: Text(
-          'facebook',
+        title: Text(_selectedIndex == 0 ?
+          'Corner' : _selectedIndex == 1 ? 'notifications' : 'My Profile',
           style: TextStyle(
-            color: AppColors.facebookBlue,
+            color: const Color(0xFF795548),
             fontSize: 28.sp,
             fontWeight: FontWeight.bold,
           ),
@@ -48,9 +49,13 @@ class _HomeScreenState extends State<HomeScreen> {
             icon: Icon(Icons.notifications),
             label: 'Notifications',
           ),
+          BottomNavigationBarItem(
+            icon: Icon(Icons.person),
+            label: 'Profile',
+          ),
         ],
         currentIndex: _selectedIndex,
-        selectedItemColor: AppColors.facebookBlue,
+        selectedItemColor: const Color(0xFF795548),
         onTap: _onItemTapped,
       ),
     );

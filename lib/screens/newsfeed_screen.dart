@@ -51,6 +51,94 @@ class _NewsFeedScreenState extends State<NewsFeedScreen> {
       likes: 200,
       comments: [],
       avatarAsset: 'assets/images/classmate.png',
+      imageAsset: 'assets/images/9.jpg',
+    ),
+
+    // ANOTHER CLASSMATE'S POST
+    Post(
+      authorName: 'Janine Anne',
+      date: 'December 5',
+      text: 'Just finished a great book!',
+      likes: 150,
+      comments: [],
+      avatarAsset: 'assets/images/1.jpg',
+      imageAsset: 'assets/images/10.jpeg',
+    ),
+
+    // ANOTHER CLASSMATE'S POST
+    Post(
+      authorName: 'Beverly',
+      date: 'December 10',
+      text: 'Excited for the weekend!',
+      likes: 75,
+      comments: [],
+      avatarAsset: 'assets/images/2.jpg',
+      imageAsset: 'assets/images/post_image.png',
+    ),
+
+    // ANOTHER CLASSMATE'S POST
+    Post(
+      authorName: 'Niana',
+      date: 'December 15',
+      text: 'Had a great time at the concert!',
+      likes: 120,
+      comments: [],
+      avatarAsset: 'assets/images/3.jpg',
+      imageAsset: 'assets/images/post_image.png',
+    ),
+
+    // ANOTHER CLASSMATE'S POST
+    Post(
+      authorName: 'Jasmine',
+      date: 'December 20',
+      text: 'Just started a new project!',
+      likes: 90,
+      comments: [],
+      avatarAsset: 'assets/images/4.jpg',
+      imageAsset: 'assets/images/post_image.png',
+    ),
+
+    // ANOTHER CLASSMATE'S POST
+    Post(
+      authorName: 'Katrina',
+      date: 'December 25',
+      text: 'Loving the new features in Flutter!',
+      likes: 180,
+      comments: [],
+      avatarAsset: 'assets/images/5.jpg',
+      imageAsset: 'assets/images/post_image.png',
+    ),
+
+    // ANOTHER CLASSMATE'S POST
+    Post(
+      authorName: 'Megan',
+      date: 'December 30',
+      text: 'Cant wait for the weekend!',
+      likes: 60,
+      comments: [],
+      avatarAsset: 'assets/images/6.jpg',
+      imageAsset: 'assets/images/post_image.png',
+    ),
+
+    // ANOTHER CLASSMATE'S POST
+    Post(
+      authorName: 'Sophia',
+      date: 'January 5',
+      text: 'Just finished a great book!',
+      likes: 110,
+      comments: [],
+      avatarAsset: 'assets/images/7.jpg',
+      imageAsset: 'assets/images/post_image.png',
+    ),
+
+    // ANOTHER CLASSMATE'S POST
+    Post(
+      authorName: 'Olivia',
+      date: 'January 10',
+      text: 'Excited for the weekend!',
+      likes: 95,
+      comments: [],
+      avatarAsset: 'assets/images/8.jpg',
       imageAsset: 'assets/images/post_image.png',
     ),
   ];

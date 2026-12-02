@@ -47,7 +47,7 @@ class NewsFeedCard extends StatelessWidget {
                 // CircleAvatar using an AssetImage or NetworkImage.
                 CircleAvatar(
                   radius: 20.r,
-                  backgroundColor: AppColors.lightGrey,
+                  backgroundColor: const Color(0xFFE0E0E0),
                   backgroundImage: AssetImage(avatarAsset), // Replace with your own image asset
                 ),
                 SizedBox(width: 10.w),
@@ -61,12 +61,12 @@ class NewsFeedCard extends StatelessWidget {
                     CustomText(
                       text: date,
                       fontSize: 13,
-                      color: AppColors.grey,
+                        color: const Color(0xFF808080),
                     ),
                   ],
                 ),
                 const Spacer(),
-                const Icon(Icons.more_horiz, color: AppColors.grey),
+                  const Icon(Icons.more_horiz, color: Color(0xFF808080)),
               ],
             ),
             SizedBox(height: 10.h),
@@ -90,11 +90,11 @@ class NewsFeedCard extends StatelessWidget {
                     return Container(
                       width: double.infinity,
                       height: 200.h,
-                      color: AppColors.lightGrey,
+                      color: const Color(0xFFE0E0E0),
                       alignment: Alignment.center,
                       child: const CustomText(
                         text: 'Post image',
-                        color: AppColors.grey,
+                          color: Color(0xFF808080),
                       ),
                     );
                   },
@@ -104,18 +104,18 @@ class NewsFeedCard extends StatelessWidget {
             // Likes, comments, and shares.
             Row(
               children: [
-                const Icon(
-                  Icons.thumb_up,
-                  color: AppColors.facebookBlue,
-                  size: 18,
-                ),
+                  const Icon(
+                    Icons.thumb_up,
+                    color: Color(0xFF808080),
+                    size: 18,
+                  ),
                 SizedBox(width: 4.w),
                 CustomText(text: '$likes'),
                 const Spacer(),
                 const CustomText(
                   text: '42 Comments   5 Shares',
                   fontSize: 13,
-                  color: AppColors.grey,
+                    color: Color(0xFF808080),
                 ),
               ],
             ),
@@ -155,12 +155,12 @@ class NewsFeedCard extends StatelessWidget {
             Container(
               padding: EdgeInsets.symmetric(horizontal: 12.w, vertical: 8.h),
               decoration: BoxDecoration(
-                color: AppColors.lightGrey,
+                color: const Color(0xFFE0E0E0),
                 borderRadius: BorderRadius.circular(20.r),
               ),
               child: const CustomText(
                 text: 'Write a comment...',
-                color: AppColors.grey,
+                  color: Color(0xFF808080),
               ),
             ),
           ],
@@ -186,13 +186,25 @@ class _ActionButton extends StatelessWidget {
   Widget build(BuildContext context) {
     return InkWell(
       onTap: onTap,
-      child: Row(
-        children: [
-          Icon(icon, color: AppColors.grey, size: 20),
-          SizedBox(width: 6.w),
-          CustomText(text: label, color: AppColors.grey),
-        ],
+      child: SizedBox(
+        width: double.infinity,
+        child: Padding(
+          padding: EdgeInsets.symmetric(horizontal: 8.h),
+          child: Center(
+            child: FittedBox(
+              fit: BoxFit.scaleDown,
+              child: Row(
+                children: [
+                        Icon(icon, color: const Color(0xFF808080), size: 20),
+                  SizedBox(width: 6.w),
+                        CustomText(text: label, color: const Color(0xFF808080)),
+                ],
+              ),
+            ),
+          ),
       ),
+    ),
     );
   }
 }
+    
